@@ -1,0 +1,26 @@
+# Penjaga kredensial - jangan pernah di-commit
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.env
+.env
+.env.*
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.kubeconfig
+kubeconfig
+.config/
+.docker/
+.kube/
+.ssh/
+
+# Sampah umum
+*.log
+*.swp
+.DS_Store
+node_modules/
